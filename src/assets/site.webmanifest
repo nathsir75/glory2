@@ -1,0 +1,21 @@
+{
+  "name": "Glory Enterprises",
+  "short_name": "Glory",
+  "description": "Corporate IT Training, Consulting & EV Solutions",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f0f4f8",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f4f8;
+  color: #1e3a5f;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+
+  /* ── Page section header (eyebrow + h2 + optional sub) ─────── */
+  .section-eyebrow {
+    @apply text-glory-gold text-xs font-semibold uppercase tracking-widest mb-2;
+  }
+
+  /* ── Canonical card ─────────────────────────────────────────── */
+  .card {
+    @apply bg-white rounded-card border border-gray-100 shadow-card;
+  }
+  .card-hover {
+    @apply card hover:shadow-card-hover transition-shadow duration-200;
+  }
+
+  /* ── Primary button ─────────────────────────────────────────── */
+  .btn-primary {
+    @apply inline-block bg-glory-blue text-white font-semibold px-7 py-3 rounded text-sm
+           hover:bg-glory-navy transition-colors duration-150;
+  }
+
+  /* ── Gold / accent button ───────────────────────────────────── */
+  .btn-gold {
+    @apply inline-block bg-glory-gold text-glory-blue font-semibold px-7 py-3 rounded text-sm
+           hover:bg-yellow-400 transition-colors duration-150;
+  }
+
+  /* ── Ghost button (white border, on dark bg) ────────────────── */
+  .btn-ghost {
+    @apply inline-block border border-white/50 text-white font-semibold px-7 py-3 rounded text-sm
+           hover:bg-white/10 transition-colors duration-150;
+  }
+
+  /* ── Page hero header (dark bg, centered) ───────────────────── */
+  .page-header {
+    @apply bg-glory-blue text-white py-20 px-6 text-center;
+  }
+
+  /* ── Section wrapper ────────────────────────────────────────── */
+  .section-wrap {
+    @apply max-w-6xl mx-auto px-6;
+  }
+
+  /* ── Status badge ───────────────────────────────────────────── */
+  .badge {
+    @apply text-[10px] font-semibold px-2 py-0.5 rounded-full;
+  }
+}

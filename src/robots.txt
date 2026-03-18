@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin/login
+Disallow: /admin/dashboard
+Disallow: /admin/services
+Disallow: /admin/projects
+Disallow: /admin/leads
+Disallow: /admin/settings
+
+Sitemap: https://gloryent.in/sitemap.xml
